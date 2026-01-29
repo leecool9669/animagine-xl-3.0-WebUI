@@ -1,0 +1,19 @@
+{
+  "model_name": "animagine-xl-3.0",
+  "task": "text-to-image",
+  "framework": [
+    "diffusers"
+  ],
+  "weight_format": "safetensors",
+  "language": "English",
+  "pipeline_class": "StableDiffusionXLPipeline",
+  "tags": [
+    "stable-diffusion",
+    "stable-diffusion-xl",
+    "anime",
+    "manga",
+    "text-to-image"
+  ],
+  "license": "openrail++",
+  "notes": "本配置文件依据模型卡页面整理，主要用于在 WebUI 中展示 animagine-xl-3.0 的关键信息，不包含具体权重下载地址。"
+}
